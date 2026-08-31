@@ -1,0 +1,17 @@
+ex5:
+void setup() {
+  pinMode(13, OUTPUT); // LED Pin
+}
+
+void loop() {
+  // LDR value 500 ku keela vandha (darkness), Pin 13 HIGH aagum.
+  digitalWrite(13, analogRead(A0) > 500);
+}
+
+ex6:
+
+https://wokwi.com/projects/473834287583024129
+
+ex7:
+
+https://wokwi.com/projects/473835406078475265
